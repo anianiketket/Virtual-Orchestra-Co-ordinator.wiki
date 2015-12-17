@@ -4,16 +4,16 @@
 Virtual-Orchestra-Co-ordinator is an Image processing infused with Atmel AVR micro made with the aim of using simple AVR microcontrollers to execute a robotic orchestral performance. The microcontroller works as an controls music as per the hand gestures or movements of the orchestra coordinator.
 
 ## Flow of project
-# Hardawre requirements :
+## Hardawre requirements :
 * Atmel ATmega32
 * USB-TTL
 * Speakers
 * Webcam
 
-#Software requirements :
+## Software requirements :
 MATLAB R2015b
 
-# How to use?
+## How to use?
 1. Clone the repository locally.
 2. Open "AVR code" and burn "MySC1.1.hex" on ATmega32 microcontroller. Connect the PD5 pin with the speaker's positive and ground the other terminal.
 3. Connect ATmega32's RX pin with USB-TTL's TX.
@@ -28,9 +28,3 @@ cam = webcam('x'); where x is the name of your webcam
 10. Calibrate the parameters unless you have a fine blob of white pixels depicting your object, Hit 'OK' then.
 11. The program will start to run now. Gestures control the playing and stopping of music while movement of object in horizontal plane decides the tempo of the song.
 12. Make a "P" to start the music. Then move the object to and fro horizontally to change tempo according to your motion. Make a "C" to stop music and "N" to close the program.
-
-# Application :
-* The gesture detection can be used to make the daily life machines smarter and easier to work with. This can be the next level of input after touch screens.
-* The object velocity calculated can also be used to calculate the velocity of moving physical objects, e.g. cars
-
-
